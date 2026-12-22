@@ -1,0 +1,35 @@
+/* Design reference from Adorable for Apple. Not original website source. */
+/* Custom font files are not included; load the named families separately. */
+:root {
+  --apple-aecac5da-color-apple-blue: #0071E3;
+  --apple-aecac5da-color-link-blue: #0066CC;
+  --apple-aecac5da-color-signal-blue: #2997FF;
+  --apple-aecac5da-color-carbon: #1D1D1F;
+  --apple-aecac5da-color-frost: #F5F5F7;
+  --apple-aecac5da-color-ice: #F4F8FB;
+  --apple-aecac5da-color-smoke: #333333;
+  --apple-aecac5da-color-graphite: #474747;
+  --apple-aecac5da-color-ash: #707070;
+  --apple-aecac5da-color-mist: #858585;
+  --apple-aecac5da-color-onyx: #000000;
+  --apple-aecac5da-color-pebble: #E2E2E5;
+  --apple-aecac5da-font-sf-pro-display: "SF Pro Display", system-ui, sans-serif;
+  --apple-aecac5da-font-sf-pro-text: "SF Pro Text", system-ui, sans-serif;
+  --apple-aecac5da-text-12: 12px;
+  --apple-aecac5da-text-14: 14px;
+  --apple-aecac5da-text-17: 17px;
+  --apple-aecac5da-text-18: 18px;
+  --apple-aecac5da-text-21: 21px;
+  --apple-aecac5da-text-24: 24px;
+  --apple-aecac5da-text-26: 26px;
+  --apple-aecac5da-text-28: 28px;
+  --apple-aecac5da-text-34: 34px;
+  --apple-aecac5da-text-40: 40px;
+  --apple-aecac5da-text-44: 44px;
+  --apple-aecac5da-text-56: 56px;
+  --apple-aecac5da-radius-tags: 980px;
+  --apple-aecac5da-radius-cards: 8px;
+  --apple-aecac5da-radius-images: 8px;
+  --apple-aecac5da-radius-inputs: 8px;
+  --apple-aecac5da-radius-buttons: 980px;
+}

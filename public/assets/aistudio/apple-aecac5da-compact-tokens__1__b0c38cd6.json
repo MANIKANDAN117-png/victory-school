@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "version": 1,
+    "brand": "Apple",
+    "company": "Apple",
+    "website": "https://www.apple.com",
+    "referenceKind": "independent-adorable-study"
+  },
+  "colors": {
+    "apple-blue": {
+      "type": "color",
+      "value": "#0071E3"
+    },
+    "link-blue": {
+      "type": "color",
+      "value": "#0066CC"
+    },
+    "signal-blue": {
+      "type": "color",
+      "value": "#2997FF"
+    },
+    "carbon": {
+      "type": "color",
+      "value": "#1D1D1F"
+    },
+    "frost": {
+      "type": "color",
+      "value": "#F5F5F7"
+    },
+    "ice": {
+      "type": "color",
+      "value": "#F4F8FB"
+    },
+    "smoke": {
+      "type": "color",
+      "value": "#333333"
+    },
+    "graphite": {
+      "type": "color",
+      "value": "#474747"
+    },
+    "ash": {
+      "type": "color",
+      "value": "#707070"
+    },
+    "mist": {
+      "type": "color",
+      "value": "#858585"
+    },
+    "onyx": {
+      "type": "color",
+      "value": "#000000"
+    },
+    "pebble": {
+      "type": "color",
+      "value": "#E2E2E5"
+    }
+  },
+  "fonts": {
+    "sf-pro-display": {
+      "type": "fontFamily",
+      "value": "SF Pro Display"
+    },
+    "sf-pro-text": {
+      "type": "fontFamily",
+      "value": "SF Pro Text"
+    }
+  },
+  "fontSizes": {
+    "12": {
+      "type": "dimension",
+      "value": "12px"
+    },
+    "14": {
+      "type": "dimension",
+      "value": "14px"
+    },
+    "17": {
+      "type": "dimension",
+      "value": "17px"
+    },
+    "18": {
+      "type": "dimension",
+      "value": "18px"
+    },
+    "21": {
+      "type": "dimension",
+      "value": "21px"
+    },
+    "24": {
+      "type": "dimension",
+      "value": "24px"
+    },
+    "26": {
+      "type": "dimension",
+      "value": "26px"
+    },
+    "28": {
+      "type": "dimension",
+      "value": "28px"
+    },
+    "34": {
+      "type": "dimension",
+      "value": "34px"
+    },
+    "40": {
+      "type": "dimension",
+      "value": "40px"
+    },
+    "44": {
+      "type": "dimension",
+      "value": "44px"
+    },
+    "56": {
+      "type": "dimension",
+      "value": "56px"
+    }
+  },
+  "radii": {
+    "tags": {
+      "type": "dimension",
+      "value": "980px"
+    },
+    "cards": {
+      "type": "dimension",
+      "value": "8px"
+    },
+    "images": {
+      "type": "dimension",
+      "value": "8px"
+    },
+    "inputs": {
+      "type": "dimension",
+      "value": "8px"
+    },
+    "buttons": {
+      "type": "dimension",
+      "value": "980px"
+    }
+  }
+}
